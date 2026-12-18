@@ -2,6 +2,8 @@
 
 一个用Python调用Open-Meteo API并生成中文技术文档的示例项目
 
+在线文档：https://cnhka.github.io/weather-api-docs/
+
 ## 项目状态
 
 - 已完成：Python环境、Git仓库、hello.py最小运行

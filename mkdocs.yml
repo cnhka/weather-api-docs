@@ -3,4 +3,7 @@ site_name: Weather API Docs
 nav:
  - 首页: index.md
  - 天气报告: weather.md
+ - 使用指南: usage.md
+ - API说明: api.md
  - 排障记录: troubleshooting.md
+ - 变更记录: changelog.md

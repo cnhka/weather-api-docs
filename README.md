@@ -18,7 +18,3 @@
 ```bash
 python hello.py
 ```
-
----
-
-Copyright(c)2026 cnhka.Personal portfolio example. All rights reserved.

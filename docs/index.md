@@ -13,3 +13,7 @@
 - [API说明](api.md)：请求参数、返回字段和错误示例
 - [排障记录](troubleshooting.md)：实际遇到的问题与修复方式
 - [变更记录](changelog.md)：版本更新记录
+
+---
+
+Copyright(c)2026 cnhka.Personal portfolio example. All rights reserved.

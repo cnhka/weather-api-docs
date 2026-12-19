@@ -6,4 +6,6 @@ nav:
  - 使用指南: usage.md
  - API说明: api.md
  - 排障记录: troubleshooting.md
+ - 工单示例: ticket-001.md
+ - 英文FAQ: en/faq.md
  - 变更记录: changelog.md

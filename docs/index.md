@@ -2,9 +2,11 @@
 
 一个用Python调用Open-Meteo API并生成中文技术文档的示例项目。
 
+
 ## 项目说明
 
 本项目演示Docs-as-Code最小闭环：调用公开API，解析JSON，编写Markdown文档，使用Git管理版本，并通过Mkdocs发布为在线文档站点。
+
 
 ## 文档结构
 
@@ -15,6 +17,7 @@
 - [工单示例](ticket-001.md):模拟客户报错和排查过程
 - [英文FAQ](en/faq.md):常见问题英文说明
 - [变更记录](changelog.md)：版本更新记录
+
 
 ---
 

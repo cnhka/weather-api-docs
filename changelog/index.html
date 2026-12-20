@@ -93,7 +93,11 @@
             
             <li class="nav-item" data-bs-level="1"><a href="#_1" class="nav-link">变更记录</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#v010" class="nav-link">v0.1.0</a>
+            <li class="nav-item" data-bs-level="2"><a href="#010" class="nav-link">0.1.0</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#020" class="nav-link">0.2.0</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -105,12 +109,19 @@
                     <div class="col-md-9" role="main">
 
 <h1 id="_1">变更记录</h1>
-<h2 id="v010">v0.1.0</h2>
+<h2 id="010">0.1.0</h2>
 <ul>
 <li>初始化项目</li>
 <li>添加天气API调用脚本</li>
 <li>配置Mkdocs文档站点</li>
 <li>补充排障记录和导航</li>
+</ul>
+<h2 id="020">0.2.0</h2>
+<ul>
+<li>为 <code>weather.py</code> 增加 HTTP 诊断输出（URL、状态码、Content-Type、响应体片段）</li>
+<li>增加超时、SSL、连接错误处理</li>
+<li>验证并记录 200 成功示例、400 参数错误、404 路径错误</li>
+<li>新增工单目录、升级研发模板与英文 FAQ</li>
 </ul></div>
             </div>
         </div>

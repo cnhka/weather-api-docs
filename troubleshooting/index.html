@@ -8,7 +8,7 @@
         
         
         <link rel="shortcut icon" href="../img/favicon.ico">
-        <title>排障记录 - Weather API Docs</title>
+        <title>排障与工单 - Weather API Docs</title>
         <link href="../css/bootstrap.min.css" rel="stylesheet">
         <link href="../css/fontawesome.min.css" rel="stylesheet">
         <link href="../css/brands.min.css" rel="stylesheet">
@@ -47,10 +47,7 @@
                                 <a href="../api/" class="nav-link">API说明</a>
                             </li>
                             <li class="nav-item">
-                                <a href="./" class="nav-link active" aria-current="page">排障记录</a>
-                            </li>
-                            <li class="nav-item">
-                                <a href="../ticket-001/" class="nav-link">工单示例</a>
+                                <a href="./" class="nav-link active" aria-current="page">排障与工单</a>
                             </li>
                             <li class="nav-item">
                                 <a href="../en/faq/" class="nav-link">英文FAQ</a>
@@ -72,7 +69,7 @@
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a rel="next" href="../ticket-001/" class="nav-link">
+                                <a rel="next" href="../en/faq/" class="nav-link">
                                     Next <i class="fa fa-arrow-right"></i>
                                 </a>
                             </li>
@@ -105,6 +102,14 @@
               </ul>
             </li>
             <li class="nav-item" data-bs-level="2"><a href="#3yaml" class="nav-link">3.YAML冒号后缺少空格</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">相关工单</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">升级研发模板</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -141,6 +146,16 @@
 <li><strong>原因</strong>：<code>mkdocs.yml</code>中写成<code>- 首页：index.md</code>，冒号后没有空格，YAML将其识别为普通字符串。</li>
 <li><strong>修复</strong>：改为<code>- 首页： index.md</code>、<code>- 天气报告： weather.md</code>，冒号后保留一个空格。</li>
 <li><strong>验证</strong>：刷新<code>http://127.0.0.1:8000/</code>，左侧导航正常显示。</li>
+</ul>
+<h2 id="_2">相关工单</h2>
+<ul>
+<li><a href="../tickets/ticket-001/">工单 001</a></li>
+<li><a href="../tickets/ticket-002/">工单 002</a></li>
+<li><a href="../tickets/ticket-003/">工单 003</a></li>
+</ul>
+<h2 id="_3">升级研发模板</h2>
+<ul>
+<li><a href="../escalation-template/">升级模板</a></li>
 </ul></div>
             </div>
         </div>

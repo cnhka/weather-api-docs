@@ -29,3 +29,15 @@
 - **原因**：`mkdocs.yml`中写成`- 首页：index.md`，冒号后没有空格，YAML将其识别为普通字符串。
 - **修复**：改为`- 首页： index.md`、`- 天气报告： weather.md`，冒号后保留一个空格。
 - **验证**：刷新`http://127.0.0.1:8000/`，左侧导航正常显示。
+
+
+## 相关工单
+
+- [工单 001](tickets/ticket-001.md)
+- [工单 002](tickets/ticket-002.md)
+- [工单 003](tickets/ticket-003.md)
+
+
+## 升级研发模板
+
+- [升级模板](escalation-template.md)

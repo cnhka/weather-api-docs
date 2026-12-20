@@ -25,6 +25,18 @@
 
 ## 成功示例
 
+请求参数：`latitude=30.67`、`longitude=104.06`、`current_weather=True`
+
+- 请求 URL：`https://api.open-meteo.com/v1/forecast?latitude=30.67&longitude=104.06&current_weather=True`
+- 状态码：`200`
+- Content-Type：`application/json; charset=utf-8`
+
+响应体前 300 字符：
+
+```json
+{"latitude":30.685411,"longitude":104.00943,"generationtime_ms":0.2874135971069336,"utc_offset_seconds":0,"timezone":"GMT","timezone_abbreviation":"GMT","elevation":503.0,"current_weather_units":{"time":"iso8601","interval":"seconds","temperature":"°C","windspeed":"km/h","winddirection":"°","is_day":0}}
+```
+
 终端输出：
 
 温度：7.1℃，风速7.3km/h

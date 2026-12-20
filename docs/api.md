@@ -56,7 +56,7 @@ API 返回错误： Not Found
 - 请求 URL：`https://api.open-meteo.com/v1/forecast?latitude=abc&longitude=104.06&current_weather=True`
 - 状态码：400
 - Content-Type：`application/json; charset=utf-8`
--响应体：
+- 响应体：
 
 ```json
 {"error":true,"reason":"Invalid value: Cannot initialize Float from invalid String value abc"}

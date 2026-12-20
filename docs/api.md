@@ -32,11 +32,37 @@
 
 ## 错误示例
 
-如果参数写错，接口会返回错误信息，例如：
 
-error:true
+### 示例 1：路径拼写错误（404）
 
-reason:invalid latitude
+将 `forecast` 误写为 `forecas`：
+
+- 请求 URL：`https://api.open-meteo.com/v1/forecas?latitude=30.67&longitude=104.06&current_weather=True`
+- 状态码：`404`
+- Content-Type：`application/json; charset=utf-8`
+- 响应体：
+
+```json
+{"reason":"Not Found","error":true}
+```
+
+API 返回错误： Not Found
+
+
+### 示例2：参数类型错误（400）
+
+将 latitude 传入字符串 "abc"：
+
+- 请求 URL：`https://api.open-meteo.com/v1/forecast?latitude=abc&longitude=104.06&current_weather=True`
+- 状态码：400
+- Content-Type：`application/json; charset=utf-8`
+-响应体：
+
+```json
+{"error":true,"reason":"Invalid value: Cannot initialize Float from invalid String value abc"}
+```
+
+API 返回错误： Invalid value: Cannot initialize Float from invalid String value abc
 
 
 ## 说明

@@ -184,9 +184,28 @@
 <p>终端输出：</p>
 <p>温度：7.1℃，风速7.3km/h</p>
 <h2 id="_5">错误示例</h2>
-<p>如果参数写错，接口会返回错误信息，例如：</p>
-<p>error:true</p>
-<p>reason:invalid latitude</p>
+<h3 id="1404">示例 1：路径拼写错误（404）</h3>
+<p>将 <code>forecast</code> 误写为 <code>forecas</code>：</p>
+<ul>
+<li>请求 URL：<code>https://api.open-meteo.com/v1/forecas?latitude=30.67&amp;longitude=104.06&amp;current_weather=True</code></li>
+<li>状态码：<code>404</code></li>
+<li>Content-Type：<code>application/json; charset=utf-8</code></li>
+<li>响应体：</li>
+</ul>
+<pre><code class="language-json">{&quot;reason&quot;:&quot;Not Found&quot;,&quot;error&quot;:true}
+</code></pre>
+<p>API 返回错误： Not Found</p>
+<h3 id="2400">示例2：参数类型错误（400）</h3>
+<p>将 latitude 传入字符串 "abc"：</p>
+<ul>
+<li>请求 URL：<code>https://api.open-meteo.com/v1/forecast?latitude=abc&amp;longitude=104.06&amp;current_weather=True</code></li>
+<li>状态码：400</li>
+<li>Content-Type：<code>application/json; charset=utf-8</code></li>
+<li>响应体：</li>
+</ul>
+<pre><code class="language-json">{&quot;error&quot;:true,&quot;reason&quot;:&quot;Invalid value: Cannot initialize Float from invalid String value abc&quot;}
+</code></pre>
+<p>API 返回错误： Invalid value: Cannot initialize Float from invalid String value abc</p>
 <h2 id="_6">说明</h2>
 <p>这个API不需要API Key</p></div>
             </div>

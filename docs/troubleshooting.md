@@ -33,9 +33,31 @@
 
 ## 日志排查示例
 
+**输入**
+
 ```text
 grep "ERROR" app.log
-Get-Content app.log -Tail 3
+```
+
+
+**输出**
+
+```text
+2026-12-21 09:00:02 ERROR request timeout
+```
+
+**输入**
+
+```text
+tail -n 3 app.log
+```
+
+**输出**
+
+```text
+2026-12-21 09:00:02 ERROR request timeout
+2026-12-21 09:00:03 INFO retry
+2026-12-21 09:00:04 INFO success temperature=6.9
 ```
 
 

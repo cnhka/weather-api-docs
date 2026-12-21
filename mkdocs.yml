@@ -11,6 +11,6 @@ nav:
      - 工单001: tickets/001-null-response.md
      - 工单002: tickets/002-keyerror-weather.md
      - 工单003: tickets/003-latitude-type-error.md
-     - 升级研发模板: tickets/escalation-template
+     - 升级研发模板: tickets/escalation-template.md
  - 英文FAQ: en/faq.md
  - 变更记录: changelog.md

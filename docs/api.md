@@ -42,7 +42,7 @@
 温度：7.1℃，风速7.3km/h
 
 
-可用curl复现：
+## 使用curl复现
 
 ```powershell
 curl.exe -i "https://api.open-meteo.com/v1/forecast?latitude=30.67&longitude=104.06&current_weather=true"
@@ -66,6 +66,24 @@ Content-Type: application/json; charset=utf-8
  "elevation":503.0
 }
 ```
+
+## 使用 Apifox 复现
+
+1. 新建 HTTP 请求，Method 选 `GET`
+2. URL 填 `https://api.open-meteo.com/v1/forecast`
+3. Params 填 `latitude=30.67`、`longitude=104.06`、`current_weather=true`
+4. 点击发送，查看状态码 `200`、响应头 `Content-Type: application/json` 和 JSON 响应体
+5. 将 `latitude` 改为 `abc`，查看 `400` 与错误 JSON
+
+
+## 验证方式
+
+本页示例已通过以下方式复现：
+
+- `weather.py`：打印状态码、Content-Type 与响应体片段
+- `curl.exe -i`：命令行复现 200、400、404
+- 浏览器直接访问完整 URL：查看原始 JSON
+- Apifox / Postman也可用于图形化复现相同请求
 
 
 ## 错误示例

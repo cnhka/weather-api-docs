@@ -72,6 +72,13 @@ tail -n 3 app.log
  示例：GitHub push 出现 `SSL/TLS connection failed`，属于第 3 层 TLS 握手失败，不是 Python 代码错误。
 
 
+## 模拟查询示例
+
+```sql
+SELECT id,status,created_at From tickets WHERE status = 'open' ORDER BY created_at DESC LIMIT 5
+```
+
+
 ## 相关工单
 
 - [工单 001](tickets/ticket-001.md)

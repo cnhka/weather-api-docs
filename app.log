@@ -1,0 +1,5 @@
+2026-12-21 09:00:00 INFO start weather script
+2026-12-21 09:00:01 INFO request url=https://api.open-meteo.com/v1/forecast
+2026-12-21 09:00:02 ERROR request timeout
+2026-12-21 09:00:03 INFO retry
+2026-12-21 09:00:04 INFO success temperature=6.9

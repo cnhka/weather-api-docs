@@ -31,6 +31,14 @@
 - **验证**：刷新`http://127.0.0.1:8000/`，左侧导航正常显示。
 
 
+## 日志排查示例
+
+```text
+grep "ERROR" app.log
+Get-Content app.log -Tail 3
+```
+
+
 ## 相关工单
 
 - [工单 001](tickets/ticket-001.md)

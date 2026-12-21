@@ -105,11 +105,15 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">相关工单</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">日志排查示例</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">升级研发模板</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">相关工单</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">升级研发模板</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -147,13 +151,17 @@
 <li><strong>修复</strong>：改为<code>- 首页： index.md</code>、<code>- 天气报告： weather.md</code>，冒号后保留一个空格。</li>
 <li><strong>验证</strong>：刷新<code>http://127.0.0.1:8000/</code>，左侧导航正常显示。</li>
 </ul>
-<h2 id="_2">相关工单</h2>
+<h2 id="_2">日志排查示例</h2>
+<pre><code class="language-text">grep &quot;ERROR&quot; app.log
+Get-Content app.log -Tail 3
+</code></pre>
+<h2 id="_3">相关工单</h2>
 <ul>
 <li><a href="../tickets/ticket-001/">工单 001</a></li>
 <li><a href="../tickets/ticket-002/">工单 002</a></li>
 <li><a href="../tickets/ticket-003/">工单 003</a></li>
 </ul>
-<h2 id="_3">升级研发模板</h2>
+<h2 id="_4">升级研发模板</h2>
 <ul>
 <li><a href="../escalation-template/">升级模板</a></li>
 </ul></div>

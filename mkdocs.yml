@@ -9,8 +9,8 @@ nav:
  - 工单与升级: 
      - 工单总览: tickets.md
      - 工单001: tickets/001-null-response.md
-     - 工单002: tickets/002-invalid-request.md
-     - 工单003: tickets/003-service-unavailable.md
+     - 工单002: tickets/002-keyerror-weather.md
+     - 工单003: tickets/003-latitude-type-error.md
      - 升级研发模板: tickets/escalation-template
  - 英文FAQ: en/faq.md
  - 变更记录: changelog.md

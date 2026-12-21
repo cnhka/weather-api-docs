@@ -7,14 +7,14 @@
         
         
         
-        <link rel="shortcut icon" href="../../img/favicon.ico">
-        <title>工单 001：调用天气 API 返回空值 - Weather API Docs</title>
-        <link href="../../css/bootstrap.min.css" rel="stylesheet">
-        <link href="../../css/fontawesome.min.css" rel="stylesheet">
-        <link href="../../css/brands.min.css" rel="stylesheet">
-        <link href="../../css/solid.min.css" rel="stylesheet">
-        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
-        <link href="../../css/base.css" rel="stylesheet">
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>工单总览 - Weather API Docs</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
         <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
         <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
@@ -24,7 +24,7 @@
     <body>
         <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
             <div class="container">
-                <a class="navbar-brand" href="../..">Weather API Docs</a>
+                <a class="navbar-brand" href="..">Weather API Docs</a>
                 <!-- Expander button -->
                 <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -35,25 +35,50 @@
                         <!-- Main navigation -->
                         <ul class="nav navbar-nav">
                             <li class="nav-item">
-                                <a href="../.." class="nav-link">首页</a>
+                                <a href=".." class="nav-link">首页</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../../weather/" class="nav-link">天气报告</a>
+                                <a href="../weather/" class="nav-link">天气报告</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../../usage/" class="nav-link">使用指南</a>
+                                <a href="../usage/" class="nav-link">使用指南</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../../api/" class="nav-link">API说明</a>
+                                <a href="../api/" class="nav-link">API说明</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../../troubleshooting/" class="nav-link">排障与工单</a>
+                                <a href="../troubleshooting/" class="nav-link">排障记录</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">工单与升级</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">工单总览</a>
+</li>
+                                    
+<li>
+    <a href="001-null-response/" class="dropdown-item">工单001</a>
+</li>
+                                    
+<li>
+    <a href="002-keyerror-weather/" class="dropdown-item">工单002</a>
+</li>
+                                    
+<li>
+    <a href="003-latitude-type-error/" class="dropdown-item">工单003</a>
+</li>
+                                    
+<li>
+    <a href="escalation-template" class="dropdown-item">升级研发模板</a>
+</li>
+                                </ul>
                             </li>
                             <li class="nav-item">
-                                <a href="../../en/faq/" class="nav-link">英文FAQ</a>
+                                <a href="../en/faq/" class="nav-link">英文FAQ</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../../changelog/" class="nav-link">变更记录</a>
+                                <a href="../changelog/" class="nav-link">变更记录</a>
                             </li>
                         </ul>
 
@@ -63,6 +88,16 @@
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../troubleshooting/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="001-null-response/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
                     </ul>
                 </div>
             </div>
@@ -81,36 +116,8 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-bs-level="1"><a href="#001-api" class="nav-link">工单 001：调用天气 API 返回空值</a>
+            <li class="nav-item" data-bs-level="1"><a href="#_1" class="nav-link">工单与升级模板</a>
               <ul class="nav flex-column">
-            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">现象</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">环境与请求</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">复现步骤</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">排查过程</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">根因</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_6" class="nav-link">解决</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_7" class="nav-link">验证</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
         </ul>
@@ -118,39 +125,13 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="001-api">工单 001：调用天气 API 返回空值</h1>
-<h2 id="_1">现象</h2>
-<p>客户反馈调用接口后，程序没有报错，但温度字段为空或显示 <code>None</code>。</p>
-<h2 id="_2">环境与请求</h2>
+<h1 id="_1">工单与升级模板</h1>
 <ul>
-<li>脚本：<code>weather.py</code></li>
-<li>接口：<code>https://api.open-meteo.com/v1/forecast</code></li>
-<li>参数：<code>latitude</code>、<code>longitude</code>、<code>current_weather</code></li>
-</ul>
-<h2 id="_3">复现步骤</h2>
-<ol>
-<li>运行 <code>python weather.py</code></li>
-<li>查看终端输出</li>
-<li>对比 API 原始返回 JSON</li>
-</ol>
-<h2 id="_4">排查过程</h2>
-<ol>
-<li>检查请求 URL 与参数是否拼写正确.</li>
-<li>用浏览器或 <code>curl</code> 直接访问接口，确认是否返回数据.</li>
-<li>打印 <code>data.keys()</code>，确认返回结构。</li>
-<li>检查 <code>data["current_weather"]</code> 是否存在。</li>
-<li>检查字段名是否为 <code>temperature</code> / <code>windspeed</code>。</li>
-</ol>
-<h2 id="_5">根因</h2>
-<p>客户把 <code>latitude</code> 传成了字符串，或请求参数名拼错，导致 API 返回错误信息而不是 <code>current_weather</code> 对象。</p>
-<h2 id="_6">解决</h2>
-<ul>
-<li>将经纬度改为数字类型；</li>
-<li>增加返回结构检查；</li>
-<li>出错时打印完整 JSON 以便排查。</li>
-</ul>
-<h2 id="_7">验证</h2>
-<p>重新运行 <code>python weather.py</code>，成功输出温度与风速</p></div>
+<li><a href="001-null-response/">工单001：调用天气API返回空值</a></li>
+<li><a href="002-keyerror-weather/">工单002：KeyError 'weather'</a></li>
+<li><a href="003-latitude-type-error/">工单003：latitude参数类型错误</a></li>
+<li><a href="escalation-template/">升级研发模板</a></li>
+</ul></div>
             </div>
         </div>
 
@@ -158,13 +139,13 @@
             <hr>
             <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
         </footer>
-        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script src="../js/bootstrap.bundle.min.js"></script>
         <script>
-            var base_url = "../..",
+            var base_url = "..",
                 shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
         </script>
-        <script src="../../js/base.js"></script>
-        <script src="../../search/main.js"></script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
 
         <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-lg">

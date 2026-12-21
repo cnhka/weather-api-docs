@@ -47,7 +47,32 @@
                                 <a href="../api/" class="nav-link">API说明</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../troubleshooting/" class="nav-link">排障与工单</a>
+                                <a href="../troubleshooting/" class="nav-link">排障记录</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">工单与升级</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../tickets/" class="dropdown-item">工单总览</a>
+</li>
+                                    
+<li>
+    <a href="../tickets/001-null-response/" class="dropdown-item">工单001</a>
+</li>
+                                    
+<li>
+    <a href="../tickets/002-keyerror-weather/" class="dropdown-item">工单002</a>
+</li>
+                                    
+<li>
+    <a href="../tickets/003-latitude-type-error/" class="dropdown-item">工单003</a>
+</li>
+                                    
+<li>
+    <a href="../tickets/escalation-template" class="dropdown-item">升级研发模板</a>
+</li>
+                                </ul>
                             </li>
                             <li class="nav-item">
                                 <a href="../en/faq/" class="nav-link">英文FAQ</a>
@@ -112,16 +137,18 @@
 <h2 id="010">0.1.0</h2>
 <ul>
 <li>初始化项目</li>
-<li>添加天气API调用脚本</li>
-<li>配置Mkdocs文档站点</li>
+<li>添加天气 API 调用脚本</li>
+<li>配置 MkDocs 文档站点</li>
 <li>补充排障记录和导航</li>
 </ul>
 <h2 id="020">0.2.0</h2>
 <ul>
+<li>完善 Python 调用 Open-Meteo API 与 JSON 解析</li>
 <li>为 <code>weather.py</code> 增加 HTTP 诊断输出（URL、状态码、Content-Type、响应体片段）</li>
-<li>增加超时、SSL、连接错误处理</li>
-<li>验证并记录 200 成功示例、400 参数错误、404 路径错误</li>
-<li>新增工单目录、升级研发模板与英文 FAQ</li>
+<li>增加超时、SSL、连接错误处理<br/>- 验证并记录 200 成功示例、400 参数错误、404 路径错误</li>
+<li>新增 curl 与Apifox复现、<code>grep</code>/<code>tail</code> 日志排查示例及连接排查顺序</li>
+<li>新增 FAQ、排障记录、工单示例与升级研发模板</li>
+<li>更新 README，补充在线文档链接与项目状态</li>
 </ul></div>
             </div>
         </div>

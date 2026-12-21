@@ -8,7 +8,7 @@
         
         
         <link rel="shortcut icon" href="../../img/favicon.ico">
-        <title>工单 002：KeyError 'weather' - Weather API Docs</title>
+        <title>工单003 - Weather API Docs</title>
         <link href="../../css/bootstrap.min.css" rel="stylesheet">
         <link href="../../css/fontawesome.min.css" rel="stylesheet">
         <link href="../../css/brands.min.css" rel="stylesheet">
@@ -47,7 +47,32 @@
                                 <a href="../../api/" class="nav-link">API说明</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../../troubleshooting/" class="nav-link">排障与工单</a>
+                                <a href="../../troubleshooting/" class="nav-link">排障记录</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">工单与升级</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../" class="dropdown-item">工单总览</a>
+</li>
+                                    
+<li>
+    <a href="../001-null-response/" class="dropdown-item">工单001</a>
+</li>
+                                    
+<li>
+    <a href="../002-keyerror-weather/" class="dropdown-item">工单002</a>
+</li>
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">工单003</a>
+</li>
+                                    
+<li>
+    <a href="../escalation-template" class="dropdown-item">升级研发模板</a>
+</li>
+                                </ul>
                             </li>
                             <li class="nav-item">
                                 <a href="../../en/faq/" class="nav-link">英文FAQ</a>
@@ -63,6 +88,16 @@
                                 <i class="fa fa-search"></i> Search
                             </a>
                         </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../002-keyerror-weather/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../../en/faq/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
                     </ul>
                 </div>
             </div>
@@ -81,7 +116,7 @@
     <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
         <ul class="nav flex-column">
             
-            <li class="nav-item" data-bs-level="1"><a href="#002keyerror-weather" class="nav-link">工单 002：KeyError 'weather'</a>
+            <li class="nav-item" data-bs-level="1"><a href="#003latitude" class="nav-link">工单 003：latitude 参数类型错误</a>
               <ul class="nav flex-column">
             <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">现象</a>
               <ul class="nav flex-column">
@@ -114,19 +149,19 @@
 </div></div>
                     <div class="col-md-9" role="main">
 
-<h1 id="002keyerror-weather">工单 002：KeyError 'weather'</h1>
+<h1 id="003latitude">工单 003：latitude 参数类型错误</h1>
 <h2 id="_1">现象</h2>
-<p>运行 <code>python weather.py</code> 报错：<code>KeyError: 'weather'</code></p>
+<p>将 <code>latitude</code> 设为 <code>"abc"</code> 后运行，脚本报 <code>KeyError: 'current_weather'</code>。</p>
 <h2 id="_2">复现</h2>
-<p>将 <code>data["current_weather"]</code> 改为 <code>data["weather"]</code>，运行脚本。</p>
+<p>修改 <code>params</code> 中 <code>"latitude": "abc"</code>，运行 <code>python weather.py</code>。</p>
 <h2 id="_3">排查</h2>
-<p>检查 API 返回 JSON，确认字段名为 <code>current_weather</code>，不存在 <code>weather</code>。</p>
+<p>打印 API 返回内容，出现 <code>error: true</code> 和 <code>reason</code>，说明 API 返回错误而非天气数据。</p>
 <h2 id="_4">根因</h2>
-<p>字段名拼写错误。</p>
+<p>API 要求 latitude 为数字且在合法范围内，传入字符串导致请求失败。</p>
 <h2 id="_5">解决</h2>
-<p>改回 <code>data["current_weather"]</code>。</p>
+<p>将 <code>latitude</code> 改回 <code>30.67</code>。</p>
 <h2 id="_6">验证</h2>
-<p>重新运行，正常输出温度与风速。</p></div>
+<p>重新运行，正常输出天气。</p></div>
             </div>
         </div>
 

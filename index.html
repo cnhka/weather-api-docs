@@ -47,7 +47,32 @@
                                 <a href="api/" class="nav-link">API说明</a>
                             </li>
                             <li class="nav-item">
-                                <a href="troubleshooting/" class="nav-link">排障与工单</a>
+                                <a href="troubleshooting/" class="nav-link">排障记录</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">工单与升级</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="tickets/" class="dropdown-item">工单总览</a>
+</li>
+                                    
+<li>
+    <a href="tickets/001-null-response/" class="dropdown-item">工单001</a>
+</li>
+                                    
+<li>
+    <a href="tickets/002-keyerror-weather/" class="dropdown-item">工单002</a>
+</li>
+                                    
+<li>
+    <a href="tickets/003-latitude-type-error/" class="dropdown-item">工单003</a>
+</li>
+                                    
+<li>
+    <a href="tickets/escalation-template" class="dropdown-item">升级研发模板</a>
+</li>
+                                </ul>
                             </li>
                             <li class="nav-item">
                                 <a href="en/faq/" class="nav-link">英文FAQ</a>
@@ -101,10 +126,6 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">工单与升级模板</a>
-              <ul class="nav flex-column">
-              </ul>
-            </li>
               </ul>
             </li>
         </ul>
@@ -121,16 +142,10 @@
 <li><a href="weather/">天气报告</a>：成都当前天气示例</li>
 <li><a href="usage/">使用指南</a>：环境与运行步骤</li>
 <li><a href="api/">API说明</a>：请求参数、返回字段，成功示例、复现验证和错误示例</li>
-<li><a href="troubleshooting/">排障与工单</a>：实际遇到的问题、日志排查、连接排查、模拟查询、修复方式与工单示例。</li>
+<li><a href="troubleshooting/">排障记录</a>：实际遇到的问题、日志排查、连接排查、模拟查询、修复方式</li>
+<li><a href="tickets/">工单与升级</a>:调用天气API返回空值、KeyError、latitude参数类型错误、升级研发模板</li>
 <li><a href="en/faq/">英文FAQ</a>:常见问题英文说明</li>
 <li><a href="changelog/">变更记录</a>：版本更新记录</li>
-</ul>
-<h2 id="_3">工单与升级模板</h2>
-<ul>
-<li><a href="tickets/ticket-001/">工单001-调用天气API返回空值</a></li>
-<li><a href="tickets/ticket-002/">工单002-KeyError'weather'</a></li>
-<li><a href="tickets/ticket-003/">工单003-latitude参数类型错误</a></li>
-<li><a href="escalation-template/">升级研发模板</a></li>
 </ul>
 <hr />
 <p>Copyright(c)2026 cnhka.Personal portfolio example. All rights reserved.</p></div>
@@ -215,5 +230,5 @@
 
 <!--
 MkDocs version : 1.6.1
-Build Date UTC : 2026-12-21 10:11:56.741665+00:00
+Build Date UTC : 2026-12-21 13:41:00.111146+00:00
 -->

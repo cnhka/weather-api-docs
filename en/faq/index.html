@@ -47,7 +47,32 @@
                                 <a href="../../api/" class="nav-link">API说明</a>
                             </li>
                             <li class="nav-item">
-                                <a href="../../troubleshooting/" class="nav-link">排障与工单</a>
+                                <a href="../../troubleshooting/" class="nav-link">排障记录</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">工单与升级</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../tickets/" class="dropdown-item">工单总览</a>
+</li>
+                                    
+<li>
+    <a href="../../tickets/001-null-response/" class="dropdown-item">工单001</a>
+</li>
+                                    
+<li>
+    <a href="../../tickets/002-keyerror-weather/" class="dropdown-item">工单002</a>
+</li>
+                                    
+<li>
+    <a href="../../tickets/003-latitude-type-error/" class="dropdown-item">工单003</a>
+</li>
+                                    
+<li>
+    <a href="../../tickets/escalation-template" class="dropdown-item">升级研发模板</a>
+</li>
+                                </ul>
                             </li>
                             <li class="nav-item">
                                 <a href="./" class="nav-link active" aria-current="page">英文FAQ</a>
@@ -64,7 +89,7 @@
                             </a>
                         </li>
                             <li class="nav-item">
-                                <a rel="prev" href="../../troubleshooting/" class="nav-link">
+                                <a rel="prev" href="../../tickets/003-latitude-type-error/" class="nav-link">
                                     <i class="fa fa-arrow-left"></i> Previous
                                 </a>
                             </li>
@@ -101,7 +126,7 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#3-how-do-i-install-dependencies" class="nav-link">3. How do I install dependencies?</a>
+            <li class="nav-item" data-bs-level="2"><a href="#3-how-do-i-install-the-dependency" class="nav-link">3. How do I install the dependency?</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -109,27 +134,47 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#5-why-does-the-api-return-an-error" class="nav-link">5. Why does the API return an error?</a>
+            <li class="nav-item" data-bs-level="2"><a href="#5-what-city-does-the-script-query" class="nav-link">5. What city does the script query?</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#6-why-is-current_weather-missing" class="nav-link">6. Why is current_weather missing?</a>
+            <li class="nav-item" data-bs-level="2"><a href="#6-how-can-i-query-a-different-city" class="nav-link">6. How can I query a different city?</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#7-what-do-temperature-and-windspeed-mean" class="nav-link">7. What do temperature and windspeed mean?</a>
+            <li class="nav-item" data-bs-level="2"><a href="#7-what-does-current_weather-mean" class="nav-link">7. What does current_weather mean?</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#8-can-i-change-the-city" class="nav-link">8. Can I change the city?</a>
+            <li class="nav-item" data-bs-level="2"><a href="#8-why-does-the-script-print-content-type" class="nav-link">8. Why does the script print Content-Type?</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#9-what-if-the-request-times-out" class="nav-link">9. What if the request times out?</a>
+            <li class="nav-item" data-bs-level="2"><a href="#9-what-status-codes-does-the-api-return" class="nav-link">9. What status codes does the API return?</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#10-where-is-the-full-documentation" class="nav-link">10. Where is the full documentation?</a>
+            <li class="nav-item" data-bs-level="2"><a href="#10-why-do-i-get-keyerror-current_weather" class="nav-link">10. Why do I get KeyError: 'current_weather'?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#11-what-happens-if-latitude-is-set-to-abc" class="nav-link">11. What happens if latitude is set to "abc"?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#12-what-happens-if-the-url-path-is-misspelled" class="nav-link">12. What happens if the URL path is misspelled?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#13-what-does-timeout10-mean" class="nav-link">13. What does timeout=10 mean?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#14-how-can-i-reproduce-a-request-without-python" class="nav-link">14. How can I reproduce a request without Python?</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#15-where-can-i-find-troubleshooting-and-ticket-examples" class="nav-link">15. Where can I find troubleshooting and ticket examples?</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -142,25 +187,35 @@
 
 <h1 id="faq">FAQ</h1>
 <h2 id="1-does-this-project-require-an-api-key">1. Does this project require an API key?</h2>
-<p>No. It uses the public Open-Meteo API, which does not require an API key.</p>
+<p>No. The project uses the public Open-Meteo API, which does not require an API key.</p>
 <h2 id="2-which-python-version-is-required">2. Which Python version is required?</h2>
-<p>Python 3.11 or later is recommended.</p>
-<h2 id="3-how-do-i-install-dependencies">3. How do I install dependencies?</h2>
+<p>Python 3.11 or later is recommended. The project also runs on Python 3.14.</p>
+<h2 id="3-how-do-i-install-the-dependency">3. How do I install the dependency?</h2>
 <p>Run <code>pip install requests</code>.</p>
 <h2 id="4-how-do-i-run-the-script">4. How do I run the script?</h2>
-<p>Run <code>python weather.py</code>.</p>
-<h2 id="5-why-does-the-api-return-an-error">5. Why does the API return an error?</h2>
-<p>Check that <code>latitude</code> and <code>longitude</code> are numbers, not strings.</p>
-<h2 id="6-why-is-current_weather-missing">6. Why is <code>current_weather</code> missing?</h2>
-<p>The API response may contain an error message. Print the full JSON to inspect it.</p>
-<h2 id="7-what-do-temperature-and-windspeed-mean">7. What do <code>temperature</code> and <code>windspeed</code> mean?</h2>
-<p><code>temperature</code> is in °C and <code>windspeed</code> is in km/h.</p>
-<h2 id="8-can-i-change-the-city">8. Can I change the city?</h2>
-<p>Yes. Replace <code>latitude</code> and <code>longitude</code> with the target city's coordinates.</p>
-<h2 id="9-what-if-the-request-times-out">9. What if the request times out?</h2>
-<p>Check your network connection and increase the <code>timeout</code> value.</p>
-<h2 id="10-where-is-the-full-documentation">10. Where is the full documentation?</h2>
-<p>See the online documentation site linked in the README.</p></div>
+<p>Run <code>python weather.py</code> from the project root.</p>
+<h2 id="5-what-city-does-the-script-query">5. What city does the script query?</h2>
+<p>By default, it queries Chengdu using <code>latitude=30.67</code> and <code>longitude=104.06</code>.</p>
+<h2 id="6-how-can-i-query-a-different-city">6. How can I query a different city?</h2>
+<p>Replace the values of <code>latitude</code> and <code>longitude</code> in <code>params</code> with the target city's coordinates.</p>
+<h2 id="7-what-does-current_weather-mean">7. What does <code>current_weather</code> mean?</h2>
+<p>It is a request parameter and a response field that asks for current weather data.</p>
+<h2 id="8-why-does-the-script-print-content-type">8. Why does the script print <code>Content-Type</code>?</h2>
+<p>It helps verify that the server returned JSON rather than HTML or plain text.</p>
+<h2 id="9-what-status-codes-does-the-api-return">9. What status codes does the API return?</h2>
+<p>Common codes include <code>200</code> for success, <code>400</code> for invalid parameters, and <code>404</code> for an incorrect URL path.</p>
+<h2 id="10-why-do-i-get-keyerror-current_weather">10. Why do I get <code>KeyError: 'current_weather'</code>?</h2>
+<p>The response may be an error JSON with <code>error: true</code> and <code>reason</code>, without a <code>current_weather</code> field. The script now checks <code>data.get("error")</code> before accessing <code>current_weather</code>.</p>
+<h2 id="11-what-happens-if-latitude-is-set-to-abc">11. What happens if <code>latitude</code> is set to <code>"abc"</code>?</h2>
+<p>The API returns <code>400</code> with <code>error: true</code> and a reason such as <code>Invalid value: Cannot initialize Float from invalid String value abc</code>.</p>
+<h2 id="12-what-happens-if-the-url-path-is-misspelled">12. What happens if the URL path is misspelled?</h2>
+<p>The API returns <code>404</code> with <code>{"reason":"Not Found","error":true}</code>.</p>
+<h2 id="13-what-does-timeout10-mean">13. What does <code>timeout=10</code> mean?</h2>
+<p>The request will wait at most 10 seconds before raising a timeout error.</p>
+<h2 id="14-how-can-i-reproduce-a-request-without-python">14. How can I reproduce a request without Python?</h2>
+<p>Use <code>curl.exe -i</code> or open the full URL in a browser to inspect the status line, headers, and JSON body.</p>
+<h2 id="15-where-can-i-find-troubleshooting-and-ticket-examples">15. Where can I find troubleshooting and ticket examples?</h2>
+<p>See <code>troubleshooting.md</code>, the <code>tickets/</code> directory, and <code>escalation-template.md</code>.</p></div>
             </div>
         </div>
 

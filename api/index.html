@@ -192,6 +192,22 @@
 </code></pre>
 <p>终端输出：</p>
 <p>温度：7.1℃，风速7.3km/h</p>
+<p>可用curl复现：</p>
+<pre><code class="language-powershell">curl.exe -i &quot;https://api.open-meteo.com/v1/forecast?latitude=30.67&amp;longitude=104.06&amp;current_weather=true&quot;
+</code></pre>
+<p>返回状态行和响应头（节选）</p>
+<pre><code class="language-text">HTTP/1.1 200 OK
+Date: Mon, 21 Dec 2026 07:49:59 GMT
+Content-Type: application/json; charset=utf-8
+</code></pre>
+<p>响应体（节选）</p>
+<pre><code class="language-json">{
+ &quot;latitude&quot;:30.685411,
+ &quot;longitude&quot;:104.00943,
+ &quot;timezone&quot;:&quot;GMT&quot;,
+ &quot;elevation&quot;:503.0
+}
+</code></pre>
 <h2 id="_5">错误示例</h2>
 <h3 id="1404">示例 1：路径拼写错误（404）</h3>
 <p>将 <code>forecast</code> 误写为 <code>forecas</code>：</p>

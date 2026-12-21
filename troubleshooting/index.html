@@ -109,11 +109,15 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">相关工单</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_3" class="nav-link">连接排查顺序</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">升级研发模板</a>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">相关工单</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">升级研发模板</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -166,13 +170,21 @@
 2026-12-21 09:00:03 INFO retry
 2026-12-21 09:00:04 INFO success temperature=6.9
 </code></pre>
-<h2 id="_3">相关工单</h2>
+<h2 id="_3">连接排查顺序</h2>
+<ol>
+<li>DNS：<code>nslookup api.open-meteo.com</code></li>
+<li>TCP：<code>ping api.open-meteo.com</code> 或 <code>curl -v</code> 看到 <code>Connected to</code></li>
+<li>TLS：<code>curl -v</code> 看到 <code>TLS handshake</code> / <code>SSL certificate</code></li>
+<li>HTTP：看到 <code>HTTP/1.1 200 OK</code> 和 JSON 响应体</li>
+</ol>
+<p>示例：GitHub push 出现 <code>SSL/TLS connection failed</code>，属于第 3 层 TLS 握手失败，不是 Python 代码错误。</p>
+<h2 id="_4">相关工单</h2>
 <ul>
 <li><a href="../tickets/ticket-001/">工单 001</a></li>
 <li><a href="../tickets/ticket-002/">工单 002</a></li>
 <li><a href="../tickets/ticket-003/">工单 003</a></li>
 </ul>
-<h2 id="_4">升级研发模板</h2>
+<h2 id="_5">升级研发模板</h2>
 <ul>
 <li><a href="../escalation-template/">升级模板</a></li>
 </ul></div>

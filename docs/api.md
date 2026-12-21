@@ -42,6 +42,32 @@
 温度：7.1℃，风速7.3km/h
 
 
+可用curl复现：
+
+```powershell
+curl.exe -i "https://api.open-meteo.com/v1/forecast?latitude=30.67&longitude=104.06&current_weather=true"
+```
+
+返回状态行和响应头（节选）
+
+```text
+HTTP/1.1 200 OK
+Date: Mon, 21 Dec 2026 07:49:59 GMT
+Content-Type: application/json; charset=utf-8
+```
+
+响应体（节选）
+
+```json
+{
+ "latitude":30.685411,
+ "longitude":104.00943,
+ "timezone":"GMT",
+ "elevation":503.0
+}
+```
+
+
 ## 错误示例
 
 

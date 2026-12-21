@@ -2,7 +2,7 @@ import requests
 
 url = "https://api.open-meteo.com/v1/forecast"
 params = {
-    "latitude": 'abc',
+    "latitude": 30.67,
     "longitude": 104.06,
     "current_weather": True
 }

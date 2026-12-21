@@ -61,6 +61,17 @@ tail -n 3 app.log
 ```
 
 
+## 连接排查顺序
+
+1. DNS：`nslookup api.open-meteo.com`
+2. TCP：`ping api.open-meteo.com` 或 `curl -v` 看到 `Connected to`
+3. TLS：`curl -v` 看到 `TLS handshake` / `SSL certificate`
+4. HTTP：看到 `HTTP/1.1 200 OK` 和 JSON 响应体
+
+
+ 示例：GitHub push 出现 `SSL/TLS connection failed`，属于第 3 层 TLS 握手失败，不是 Python 代码错误。
+
+
 ## 相关工单
 
 - [工单 001](tickets/ticket-001.md)

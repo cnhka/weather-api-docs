@@ -77,15 +77,3 @@ tail -n 3 app.log
 ```sql
 SELECT id,status,created_at From tickets WHERE status = 'open' ORDER BY created_at DESC LIMIT 5
 ```
-
-
-## 相关工单
-
-- [工单 001](tickets/ticket-001.md)
-- [工单 002](tickets/ticket-002.md)
-- [工单 003](tickets/ticket-003.md)
-
-
-## 升级研发模板
-
-- [升级模板](escalation-template.md)

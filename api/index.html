@@ -109,11 +109,23 @@
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">错误示例</a>
+            <li class="nav-item" data-bs-level="2"><a href="#curl" class="nav-link">使用curl复现</a>
               <ul class="nav flex-column">
               </ul>
             </li>
-            <li class="nav-item" data-bs-level="2"><a href="#_6" class="nav-link">说明</a>
+            <li class="nav-item" data-bs-level="2"><a href="#apifox" class="nav-link">使用 Apifox 复现</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_5" class="nav-link">验证方式</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_6" class="nav-link">错误示例</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_7" class="nav-link">说明</a>
               <ul class="nav flex-column">
               </ul>
             </li>
@@ -192,7 +204,7 @@
 </code></pre>
 <p>终端输出：</p>
 <p>温度：7.1℃，风速7.3km/h</p>
-<p>可用curl复现：</p>
+<h2 id="curl">使用curl复现</h2>
 <pre><code class="language-powershell">curl.exe -i &quot;https://api.open-meteo.com/v1/forecast?latitude=30.67&amp;longitude=104.06&amp;current_weather=true&quot;
 </code></pre>
 <p>返回状态行和响应头（节选）</p>
@@ -208,7 +220,23 @@ Content-Type: application/json; charset=utf-8
  &quot;elevation&quot;:503.0
 }
 </code></pre>
-<h2 id="_5">错误示例</h2>
+<h2 id="apifox">使用 Apifox 复现</h2>
+<ol>
+<li>新建 HTTP 请求，Method 选 <code>GET</code></li>
+<li>URL 填 <code>https://api.open-meteo.com/v1/forecast</code></li>
+<li>Params 填 <code>latitude=30.67</code>、<code>longitude=104.06</code>、<code>current_weather=true</code></li>
+<li>点击发送，查看状态码 <code>200</code>、响应头 <code>Content-Type: application/json</code> 和 JSON 响应体</li>
+<li>将 <code>latitude</code> 改为 <code>abc</code>，查看 <code>400</code> 与错误 JSON</li>
+</ol>
+<h2 id="_5">验证方式</h2>
+<p>本页示例已通过以下方式复现：</p>
+<ul>
+<li><code>weather.py</code>：打印状态码、Content-Type 与响应体片段</li>
+<li><code>curl.exe -i</code>：命令行复现 200、400、404</li>
+<li>浏览器直接访问完整 URL：查看原始 JSON</li>
+<li>Apifox / Postman也可用于图形化复现相同请求</li>
+</ul>
+<h2 id="_6">错误示例</h2>
 <h3 id="1404">示例 1：路径拼写错误（404）</h3>
 <p>将 <code>forecast</code> 误写为 <code>forecas</code>：</p>
 <ul>
@@ -231,7 +259,7 @@ Content-Type: application/json; charset=utf-8
 <pre><code class="language-json">{&quot;error&quot;:true,&quot;reason&quot;:&quot;Invalid value: Cannot initialize Float from invalid String value abc&quot;}
 </code></pre>
 <p>API 返回错误： Invalid value: Cannot initialize Float from invalid String value abc</p>
-<h2 id="_6">说明</h2>
+<h2 id="_7">说明</h2>
 <p>这个API不需要API Key</p></div>
             </div>
         </div>

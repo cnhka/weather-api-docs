@@ -5,6 +5,12 @@ nav:
  - 天气报告: weather.md
  - 使用指南: usage.md
  - API说明: api.md
- - 排障与工单: troubleshooting.md
+ - 排障记录: troubleshooting.md
+ - 工单与升级: 
+     - 工单总览: tickets.md
+     - 工单001: tickets/001-null-response.md
+     - 工单002: tickets/002-invalid-request.md
+     - 工单003: tickets/003-service-unavailable.md
+     - 升级研发模板: tickets/escalation-template
  - 英文FAQ: en/faq.md
  - 变更记录: changelog.md

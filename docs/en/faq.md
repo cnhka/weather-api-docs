@@ -1,51 +1,61 @@
 # FAQ
 
-
 ## 1. Does this project require an API key?
 
-No. It uses the public Open-Meteo API, which does not require an API key.
-
+No. The project uses the public Open-Meteo API, which does not require an API key.
 
 ## 2. Which Python version is required?
 
-Python 3.11 or later is recommended.
+Python 3.11 or later is recommended. The project also runs on Python 3.14.
 
-
-## 3. How do I install dependencies?
+## 3. How do I install the dependency?
 
 Run `pip install requests`.
 
-
 ## 4. How do I run the script?
 
-Run `python weather.py`.
+Run `python weather.py` from the project root.
 
+## 5. What city does the script query?
 
-## 5. Why does the API return an error?
+By default, it queries Chengdu using `latitude=30.67` and `longitude=104.06`.
 
-Check that `latitude` and `longitude` are numbers, not strings.
+## 6. How can I query a different city?
 
+Replace the values of `latitude` and `longitude` in `params` with the target city's coordinates.
 
-## 6. Why is `current_weather` missing?
+## 7. What does `current_weather` mean?
 
-The API response may contain an error message. Print the full JSON to inspect it.
+It is a request parameter and a response field that asks for current weather data.
 
+## 8. Why does the script print `Content-Type`?
 
-## 7. What do `temperature` and `windspeed` mean?
+It helps verify that the server returned JSON rather than HTML or plain text.
 
-`temperature` is in °C and `windspeed` is in km/h.
+## 9. What status codes does the API return?
 
+Common codes include `200` for success, `400` for invalid parameters, and `404` for an incorrect URL path.
 
-## 8. Can I change the city?
+## 10. Why do I get `KeyError: 'current_weather'`?
 
-Yes. Replace `latitude` and `longitude` with the target city's coordinates.
+The response may be an error JSON with `error: true` and `reason`, without a `current_weather` field. The script now checks `data.get("error")` before accessing `current_weather`.
 
+## 11. What happens if `latitude` is set to `"abc"`?
 
-## 9. What if the request times out?
+The API returns `400` with `error: true` and a reason such as `Invalid value: Cannot initialize Float from invalid String value abc`.
 
-Check your network connection and increase the `timeout` value.
+## 12. What happens if the URL path is misspelled?
 
+The API returns `404` with `{"reason":"Not Found","error":true}`.
 
-## 10. Where is the full documentation?
+## 13. What does `timeout=10` mean?
 
-See the online documentation site linked in the README.
+The request will wait at most 10 seconds before raising a timeout error.
+
+## 14. How can I reproduce a request without Python?
+
+Use `curl.exe -i` or open the full URL in a browser to inspect the status line, headers, and JSON body.
+
+## 15. Where can I find troubleshooting and ticket examples?
+
+See `troubleshooting.md`, the `tickets/` directory, and `escalation-template.md`.

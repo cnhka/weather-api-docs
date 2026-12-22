@@ -14,3 +14,12 @@ nav:
      - 升级研发模板: tickets/escalation-template.md
  - 英文FAQ: en/faq.md
  - 变更记录: changelog.md
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !! python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true

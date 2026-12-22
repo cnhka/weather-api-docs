@@ -41,6 +41,9 @@ flowchart LR
     P --> Q[GitHub Pages 在线文档]
 ```
 
+## 相关项目
+
+AI Text Eval:https://cnhka.github.io/ai-text-eval
 
 ---
 

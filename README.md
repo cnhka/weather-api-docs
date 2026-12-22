@@ -51,4 +51,5 @@ flowchart LR
 
 ## 相关项目
 
-AI Text Eval:https://cnhka.github.io/ai-text-eval
+- AI Text Eval:https://cnhka.github.io/ai-text-eval/
+- 行业文档样例:https://cnhka.github.io/industry-doc-samples/

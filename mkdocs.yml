@@ -17,10 +17,13 @@ nav:
 
 markdown_extensions:
   - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
 
 theme:
   name: material
-  features:
-    - content.code.mermaid
+  

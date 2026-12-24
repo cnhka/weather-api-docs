@@ -64,7 +64,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#002keyerror-weather" class="md-skip">
+        <a href="#002keyerror-weather-current_weather" class="md-skip">
           Skip to content
         </a>
       
@@ -796,19 +796,37 @@
 
 
 
-<h1 id="002keyerror-weather">工单 002：KeyError 'weather'</h1>
+<h1 id="002keyerror-weather-current_weather">工单 002：KeyError: 'weather' / 'current_weather'</h1>
 <h2 id="_1">现象</h2>
-<p>运行 <code>python weather.py</code> 报错：<code>KeyError: 'weather'</code></p>
+<p>运行 <code>python weather.py</code> 时报错：</p>
+<ul>
+<li><code>KeyError: 'weather'</code>：代码把字段名写成了 <code>weather</code></li>
+<li><code>KeyError: 'current_weather'</code>：API 未返回正常天气对象，<code>data</code> 中没有 <code>current_weather</code></li>
+</ul>
 <h2 id="_2">复现</h2>
-<p>将 <code>data["current_weather"]</code> 改为 <code>data["weather"]</code>，运行脚本。</p>
+<ol>
+<li>将 <code>data["current_weather"]</code> 改为 <code>data["weather"]</code>，运行 <code>python weather.py</code>，出现 <code>KeyError: 'weather'</code>。</li>
+<li>将 <code>latitude</code> 改为 <code>"abc"</code> 后运行，API 返回错误 JSON，脚本在取 <code>data["current_weather"]</code> 时出现 <code>KeyError: 'current_weather'</code>。</li>
+</ol>
 <h2 id="_3">排查</h2>
-<p>检查 API 返回 JSON，确认字段名为 <code>current_weather</code>，不存在 <code>weather</code>。</p>
+<ol>
+<li>打印 <code>resp.status_code</code> 和 <code>resp.text</code>，确认 API 实际返回。</li>
+<li>检查 <code>data.get("error")</code>：若为真，打印 <code>reason</code>，按原因修正参数。</li>
+<li>核对字段名：正常响应中是 <code>current_weather</code>，不是 <code>weather</code>。</li>
+<li>确认 <code>data</code> 中存在 <code>current_weather</code> 后再取值。</li>
+</ol>
 <h2 id="_4">根因</h2>
-<p>字段名拼写错误。</p>
+<ul>
+<li><code>KeyError: 'weather'</code>：字段名拼写错误。</li>
+<li><code>KeyError: 'current_weather'</code>：参数错误/路径错误导致 API 返回错误 JSON，其中不含 <code>current_weather</code>。</li>
+</ul>
 <h2 id="_5">解决</h2>
-<p>改回 <code>data["current_weather"]</code>。</p>
+<ul>
+<li>将 <code>data["weather"]</code> 改回 <code>data["current_weather"]</code>。</li>
+<li>将 <code>latitude</code> 改回数字 <code>30.67</code>，并确认 URL 为 <code>/v1/forecast</code>。</li>
+</ul>
 <h2 id="_6">验证</h2>
-<p>重新运行，正常输出温度与风速。</p>
+<p>重新运行 <code>python weather.py</code>，成功输出温度与风速。</p>
 
 
 
